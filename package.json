@@ -10,8 +10,8 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@types/node": "^26.6.5",
-    "msnodesqlv8": "^6.2.1",
+    "@types/node": "^26.6.11",
+    "msnodesqlv8": "^6.3.0",
     "typescript": "^7.0.2"
   }
 }
